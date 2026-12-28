@@ -41,7 +41,7 @@ export default function ArticleEditorForm({
   const [categoryId, setCategoryId] = useState(
     initialArticle?.categoryId || (categories[0]?.id || '')
   );
-  const [authorName, setAuthorName] = useState(initialArticle?.authorName || 'Filius Patris');
+  const [authorName, setAuthorName] = useState(initialArticle?.authorName || 'Filius Patris L');
   const [coverImage, setCoverImage] = useState(
     initialArticle?.coverImage || 'https://images.unsplash.com/photo-1544025162-d76694265947?w=1200&q=80'
   );

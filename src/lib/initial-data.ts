@@ -97,7 +97,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "chikuro-surabaya.jpg",
     "url": "/chikuro.jpg",
     "alt": "Gerai Chikuro Surabaya yang Viral Ramai Pengunjung",
-    "caption": "Antrean pengunjung di gerai Chikuro Surabaya. (Foto: Bilal)",
+    "caption": "Antrean pengunjung di gerai Chikuro Surabaya. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-13T15:04:00Z"
   },
   {
@@ -105,7 +105,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "mak-anis-surabaya.jpg",
     "url": "/mak-anis.jpg",
     "alt": "Tenant Warung Mak Anis di SDK Ketintang Surabaya Ramai Antrean",
-    "caption": "Warung Mak Anis di Sentra Digital Kuliner Ketintang Surabaya. (Foto: Bilal)",
+    "caption": "Warung Mak Anis di Sentra Digital Kuliner Ketintang Surabaya. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-13T15:07:00Z"
   },
   {
@@ -113,7 +113,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "matcha-ube-surabaya.jpg",
     "url": "/matcha-ube.jpg",
     "alt": "Segelas Minuman Matcha Ube Hijau Ungu Viral FYP TikTok",
-    "caption": "Sajian kreasi matcha ube yang viral di FYP TikTok. (Foto: Najwa)",
+    "caption": "Sajian kreasi matcha ube yang viral di FYP TikTok. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-13T15:23:00Z"
   },
   {
@@ -121,7 +121,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "rosemary-surabaya.jpg",
     "url": "/rosemary.jpg",
     "alt": "Outlet Cerita Susu by Rosemary di Royal Plaza Surabaya Ramai Pengunjung",
-    "caption": "Gerai Cerita Susu by Rosemary di Royal Plaza Surabaya. (Foto: Bilal)",
+    "caption": "Gerai Cerita Susu by Rosemary di Royal Plaza Surabaya. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-14T15:15:00Z"
   },
   {
@@ -129,7 +129,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "dimsum-mentai.jpg",
     "url": "/dimsum-mentai.jpg",
     "alt": "Seporsi Dimsum Mentai Gurih Dimtei di Korean Festival Royal Plaza",
-    "caption": "Sajian Dimsum Mentai Dimtei di Korean Festival Royal Plaza Surabaya. (Foto: Najwa)",
+    "caption": "Sajian Dimsum Mentai Dimtei di Korean Festival Royal Plaza Surabaya. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-14T22:25:00Z"
   },
   {
@@ -137,7 +137,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "dimtei-booth.jpg",
     "url": "/dimtei-booth.jpg",
     "alt": "Stand Booth Dimtei Dimsum & Enerbee Juice di Korean Festival Royal Plaza Surabaya",
-    "caption": "Booth Dimtei Dimsum di Korean Festival Royal Plaza Surabaya. (Foto: Najwa)",
+    "caption": "Booth Dimtei Dimsum di Korean Festival Royal Plaza Surabaya. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-14T22:25:00Z"
   },
   {
@@ -145,7 +145,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "sego-njamoer-surabaya.jpg",
     "url": "/sego-njamoer.jpg",
     "alt": "Outlet Sego Njamoer di Royal Plaza Surabaya",
-    "caption": "Outlet Sego Njamoer di Royal Plaza Surabaya. (Foto: Bilal)",
+    "caption": "Outlet Sego Njamoer di Royal Plaza Surabaya. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-14T22:26:00Z"
   },
   {
@@ -153,7 +153,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "prj-surabaya.png",
     "url": "/prj-surabaya.png",
     "alt": "Stan Booth Kuliner BeeJay Chef di PRJ Surabaya 2026 Grand City Convex",
-    "caption": "Stan kuliner BeeJay Chef di Pekan Raya Jatim (PRJ) Surabaya 2026. (Foto: Najwa)",
+    "caption": "Stan kuliner BeeJay Chef di Pekan Raya Jatim (PRJ) Surabaya 2026. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-14T22:28:00Z"
   },
   {
@@ -161,7 +161,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
     "filename": "prj-beejay-chef.png",
     "url": "/prj-beejay-chef.png",
     "alt": "Tim Booth BeeJay Chef di PRJ Surabaya 2026",
-    "caption": "Suasana antrean pembeli di booth kuliner PRJ Surabaya 2026. (Foto: Najwa)",
+    "caption": "Suasana antrean pembeli di booth kuliner PRJ Surabaya 2026. (Foto: Filius Patris L)",
     "uploadedAt": "2026-10-14T22:28:00Z"
   }
 ];
@@ -175,7 +175,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "**SURABAYA** — Gelaran Pekan Raya Jatim (PRJ) Surabaya 2026 yang berlangsung di Grand City Exhibition & Convex Surabaya menjadi magnet bagi warga Kota Pahlawan. Berbagai arena pameran dan hiburan dipadati pengunjung, terutama di zona kuliner yang menyajikan beragam hidangan khas hingga jajanan kekinian.\n\nAntusiasme masyarakat terlihat dari antrean panjang di sejumlah tenant makanan dan minuman. **Valerie Lidyanto**, salah seorang pengunjung PRJ Surabaya 2026, menuturkan bahwa dirinya sengaja datang untuk merasakan langsung kemeriahan festival kuliner tersebut.\n\n> *\"Awalnya tahu dari media sosial kalau pilihan stannya banyak banget. Tadi sempat antre cukup lama, tapi rasanya worth it karena makanannya enak dan suasananya ramai,\"* kata Valerie saat ditemui di area pameran kuliner.\n\nIa menilai konsep jajanan praktis yang ditawarkan para pelaku usaha sangat cocok dengan atmosfer pameran, sehingga pengunjung dapat menikmati hidangan sembari mengelilingi area event. Keberadaan ragam kuliner ini turut menjadi daya tarik tersendiri dalam melengkapi keseruan PRJ Surabaya 2026.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Najwa",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&q=80",
     "categoryId": "cat-event",
     "categoryName": "Event",
@@ -184,7 +184,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/prj-surabaya.png",
-    "coverImageCaption": "Suasana antrean dan ramainya pengunjung berburu jajanan kuliner kekinian di ajang Pekan Raya Jatim (PRJ) Surabaya 2026, Grand City Convex. (Foto: Dok. Redaksi Merem Kuliner / Najwa)",
+    "coverImageCaption": "Suasana antrean dan ramainya pengunjung berburu jajanan kuliner kekinian di ajang Pekan Raya Jatim (PRJ) Surabaya 2026, Grand City Convex. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "prj surabaya 2026",
@@ -214,7 +214,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "**SURABAYA** — Pekan Raya Jatim (PRJ) Surabaya 2026 di Grand City Exhibition & Convex turut diramaikan oleh keikutsertaan jenama makanan beku (*frozen food*) lokal, **BeeJay Chef**. Jenama di bawah naungan industri pengolahan hasil laut ini hadir membawa misi memperkenalkan ragam produk olahan berbasis protein ikan yang praktis bagi keluarga modern.\n\nDalam pameran tersebut, BeeJay Chef menampilkan berbagai lini produk andalannya seperti nugget ikan, kaki naga, gyoza, hingga olahan udang. Seluruh produk diolah melalui standar higienis dengan mengusung kampanye **#dariIKAN** untuk memastikan kualitas nutrisi tetap terjaga hingga ke tangan konsumen.\n\n**Kak Lieya**, perwakilan tim pemasaran BeeJay Chef, menuturkan bahwa momentum pameran ini sangat efektif untuk menjangkau konsumen secara langsung di Surabaya.\n\n> *\"Antusiasme pengunjung sangat positif, terutama bagi mereka yang mencari produk makanan praktis untuk stok di rumah. Kami ingin masyarakat semakin familiar dengan produk olahan ikan yang tidak hanya enak, tetapi juga bernutrisi tinggi,\"* ujar Kak Lieya saat ditemui di lokasi stan.\n\nMelalui keikutsertaan ini, BeeJay Chef berharap dapat terus memasyarakatkan kebiasaan mengonsumsi produk olahan laut yang sehat dan berkualitas bagi masyarakat luas.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Bilal",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80",
     "categoryId": "cat-rekomendasi",
     "categoryName": "Rekomendasi",
@@ -223,7 +223,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": false,
     "coverImage": "/prj-beejay-chef.png",
-    "coverImageCaption": "Stan pameran BeeJay Chef di ajang Pekan Raya Jatim (PRJ) Surabaya 2026, Grand City Convex. (Foto: Dok. Redaksi Merem Kuliner / Bilal)",
+    "coverImageCaption": "Stan pameran BeeJay Chef di ajang Pekan Raya Jatim (PRJ) Surabaya 2026, Grand City Convex. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "beejay chef",
@@ -254,7 +254,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "**SURABAYA** — Kehadiran Korean Festival di Royal Plaza Surabaya menjadi angin segar bagi para pelaku usaha makanan untuk memperluas jangkauan pasar. Hal ini dirasakan langsung oleh unit usaha kuliner asal Sidoarjo, **Dimtei**, yang memanfaatkan momentum event tematik tersebut untuk memperkenalkan deretan menu andalannya kepada masyarakat Kota Pahlawan.\n\nPerwakilan usaha, **Hanifa Maulidia**, mengungkapkan bahwa keikutsertaan dalam Korean Festival memberikan dampak positif bagi penjualan serta menjadi langkah strategis sebelum membuka cabang baru di Surabaya. Menurutnya, respons pengunjung sangat antusias, terutama pada beberapa menu utama yang disajikan.\n\n> *\"Melalui event ini kami bisa memperkenalkan kepada khalayak Surabaya untuk membuka cabang, karena outlet asli kami ada di Sidoarjo,\"* ujar Hanifa.\n\nIa menambahkan bahwa dari sekian banyak pilihan hidangan, menu yang paling diminati pengunjung selama festival berlangsung adalah dimsum mentai dan dimsum tartar. Perpaduan cita rasa gurih dan saus yang khas menjadi daya tarik utama yang membuat kedua menu tersebut laris manis diserbu pembeli.\n\n### Sarana Efektif Perluas Brand Awareness di Surabaya\n\nSenada dengan Hanifa, **Mia Azzahra** menegaskan pentingnya pameran di Royal Plaza ini dalam menggaet pangsa pasar baru. Sebagai unit usaha yang berpusat di Sidoarjo, keberadaan event ini menjadi sarana efektif untuk meningkatkan *brand awareness* di wilayah tetangga.\n\n> *\"Bisa (menjangkau pelanggan baru), karena outlet asli kami ada di Sidoarjo jadi bisa menjangkau pelanggan baru dari wilayah Surabaya,\"* tutur Mia.\n\n### Komitmen Jaga Kesegaran Bahan Baku\n\nMeski meraih sukses dan mendatangkan banyak pembeli di tengah keramaian Korean Festival, operasional selama acara berlangsung tentu tidak lepas dari tantangan. Mia mengakui bahwa menjaga kualitas sajian di tengah tingginya permintaan pengunjung membutuhkan perhatian ekstra, terutama pada aspek bahan baku.\n\n> *\"Tantangannya untuk menjaga kesegaran makanan,\"* pungkas Mia.\n\nKeberhasilan menggaet pelanggan baru di Surabaya ini semakin memantapkan langkah mereka untuk segera mengekspansi usahanya dan menyapa para pecinta kuliner Surabaya secara permanen melalui pembukaan cabang baru.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Najwa",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&q=80",
     "categoryId": "cat-event",
     "categoryName": "Event",
@@ -263,7 +263,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/dimsum-mentai.jpg",
-    "coverImageCaption": "Seporsi sajian dimsum mentai lezat dari Dimtei di Korean Festival Royal Plaza Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Najwa)",
+    "coverImageCaption": "Seporsi sajian dimsum mentai lezat dari Dimtei di Korean Festival Royal Plaza Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [
       "/dimtei-booth.jpg"
     ],
@@ -296,7 +296,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "**SURABAYA** — Minuman **matcha ube** kini tengah ramai diperbincangkan di jagat kuliner tanah air. Kombinasi warnanya yang begitu memikat—perpaduan hijau pekat teh matcha dan ungu lembut dari ube (*purple yam*)—berhasil memancing rasa penasaran banyak orang, terlebih setelah videonya berulang kali melintas di linimasa For You Page (FYP) TikTok.\n\nSalah seorang penikmat kuliner, **Zahra Arivida Nuha Putri (Vida)**, mengaku awalnya ia hanya sekadar melihat ulasan yang berseliweran di TikTok. Namun karena video olahan minuman tersebut terlalu sering muncul, ia pun tak kuasa menahan rasa penasaran hingga akhirnya ikut merasakan dorongan *fear of missing out* (FOMO). Keinginan untuk mencobanya semakin kuat setelah rekannya mencicipi lebih dulu dan memberikan testimoni positif.\n\n### Tampilan Estetik Jadi Daya Tarik Utama\n\nMenurut penuturan Vida, tampilan visual minuman dua layer warna yang estetik ini memang menjadi salah satu alasan paling utama baginya saat memutuskan untuk membeli.\n\n> *\"Sangat-sangat jadi alasan sih,\"* ungkap Vida saat menceritakan bagaimana visual gradasi ungu dan hijau matcha ube berhasil memikat perhatiannya.\n\n### Perpaduan Rasa Seimbang yang *Surprisingly* Enak\n\nBicara soal rasa, pengalaman pertama mencicipi matcha ube ternyata melampaui dugaannya. Awalnya, Vida sempat mengira kombinasi teh hijau Jepang dan ubi ungu ini bakal menghasilkan sensasi rasa yang aneh di lidah. Namun ternyata, cita rasa gurih manis dari ube dan *earthy* khas matcha menyatu secara harmonis (*well-balanced*).\n\nSensasi kelezatannya kian terasa manakala minuman tersebut diaduk secara merata. Rasanya kian menyatu lembut dan menghasilkan cita rasa yang ia sebut *\"surprisingly enak\"*. Menurutnya, karakteristik inilah yang membuat racikan matcha ube memiliki keunikan tersendiri dibandingkan variasi minuman matcha lainnya di pasaran.\n\nSetelah mencicipi kesegaran pertamanya, Vida mengaku ketagihan dan ingin membelinya lagi di lain waktu. Ia bahkan berencana menjajal matcha ube di gerai lain guna mengeksplorasi racikan mana yang paling pas dan cocok di lidahnya.\n\nFenomena ini menunjukkan bahwa pamor matcha ube diprediksi masih akan terus digandrungi dalam beberapa waktu ke depan. Bagi Anda para pencinta minuman kekinian yang belum sempat mencoba, bersiaplah terjangkit gelombang FOMO berikutnya!",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Najwa",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&q=80",
     "categoryId": "cat-marem",
     "categoryName": "Marem",
@@ -305,7 +305,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": false,
     "coverImage": "/matcha-ube.jpg",
-    "coverImageCaption": "Segelas kreasi minuman matcha ube dengan paduan warna hijau dan ungu yang memikat. (Foto: Dok. Redaksi Merem Kuliner / Najwa)",
+    "coverImageCaption": "Segelas kreasi minuman matcha ube dengan paduan warna hijau dan ungu yang memikat. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "matcha ube",
@@ -334,7 +334,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "Di tengah maraknya minuman berbahan dasar susu murni, ada satu merek yang telah ditunggu oleh para penggemar susu. Para penggemarnya mengenal merek tersebut sebagai “Cerita Susu by Rosemary”. Brand ini menjual aneka olahan susu murni, berbagai makanan ringan, serta beberapa makanan yang sedang viral seperti Dubai Chewy Cookie dan Strawberry Choco.\n\nRosemary menghadirkan keberagaman produk berbahan dasar susu murni yang dapat dikustomisasi dengan berbagai pilihan rasa. Terdapat lebih dari 10 rasa yang dapat dipilih pelanggan sesuai dengan selera mereka. Antrean yang panjang menunjukkan antusiasme para penggemar susu terhadap kedatangan Cerita Susu Rosemary di Royal Plaza.\n\nAntrean panjang di Royal Plaza juga membuat petugas keamanan cukup kerepotan karena antrean mengular hingga bagian foodcourt dan pintu masuk. Saking ramainya, beberapa pelanggan tidak mendapatkan cup viral berbahan stainless steel. Beberapa pelanggan mengaku kecewa karena kehabisan cup tersebut.\n\n“Ya agak kecewa sih, Mas. Ini cuma dapat cup plastik kayak biasa. Sebenarnya kan yang dicari itu, apa sih namanya, cup yang stainless gitu loh. Meskipun nggak stainless ya. Soalnya tadi ngantri lama, tapi dapatnya cup plastik kayak gini. Cuma ya udahlah ya, yang penting susunya juga sih, Mas,” ujar Dian, salah satu pelanggan yang memesan.\n\nMenurut pengakuan Dian, dirinya telah mengantre sekitar satu setengah jam sejak pukul 19.00 WIB. Meskipun merasa kecewa, rasa dari susu murni yang dibelinya dapat mengobati kekecewaan tersebut.\n\nMenurut salah satu karyawan yang sempat diwawancarai, Rosemary saat ini sedang ramai karena sedang viral. Ia mengatakan cukup kewalahan karena selama lebih dari tiga hari outlet Rosemary ramai dikunjungi pelanggan.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Bilal",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80",
     "categoryId": "cat-viral",
     "categoryName": "Viral",
@@ -343,7 +343,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/rosemary.jpg",
-    "coverImageCaption": "Antrean pengunjung di outlet Cerita Susu by Rosemary Royal Plaza Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Bilal)",
+    "coverImageCaption": "Antrean pengunjung di outlet Cerita Susu by Rosemary Royal Plaza Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "cerita susu",
@@ -374,7 +374,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "Fenomena \"Cikuro Viral, Sampai Ditiru?\" kini menjadi perbincangan hangat setelah kudapan ini meledak di pasaran. Popularitas Chikuro sebagai jajanan yang tengah ramai dibicarakan turut diikuti munculnya produk dengan bentuk dan tampilan yang sangat menyerupai Chikuro asli. Bentuknya yang khas dan mudah dikenali menjadi salah satu karakter yang membuat Cikuro terlihat ikonik dan sukses menarik perhatian publik.\n\nChikuro memiliki bagian luar yang digoreng hingga renyah dan memiliki cita rasa gurih dengan karakter ayam yang cukup dominan. Kejutan utama terdapat pada bagian dalamnya, berupa isian saus yang lembut dan lumer ketika digigit. Perpaduan tersebut kemudian dilengkapi dengan bumbu tabur dan tingkat kepedasan yang dapat disesuaikan. Pembeli juga dapat memilih sejumlah opsi, mulai dari ukuran, bumbu tabur, tingkat kepedasan, hingga varian saus seperti Green Curry Cream Cheese, Kurimii Mentai, Barbeque Cream Cheese, dan Royal Garlic Cream Cheeese. Ketersediaan varian dapat berbeda di setiap cabang.\n\nSejumlah pelanggan yang diwawancarai turut memberikan pilihan dan penilaian mereka terhadap varian Chikuro. Kebanyakan pelanggan menyebut varian Japanese Truffle dengan isian Royal Garlic Cream Cheese dan tingkat kepedasan mild sebagai pilihan favoritnya. Pembeli akan dimanjakan dengan aroma truffle elegan yang tercium dari lapisan luar dan berpadu dengan rasa pedas dan gurihnya keju.\n\nDi balik popularitasnya, Chikuro juga mendapat ulasan yang beragam. Salah satu pengulas menilai rasa Chikuro cenderung asin karena perpaduan saus, bumbu tabur, dan adonan yang memiliki cita rasa gurih cukup kuat.\n\nMeski mendapat sejumlah kritik mengenai rasa, popularitas Chikuro tetap terlihat dari antusiasme pelanggan dan munculnya produk dengan tampilan serupa. Fenomena tersebut menunjukkan bagaimana tampilan dan karakteristik sebuah jajanan dapat dengan cepat menarik perhatian ketika menjadi tren di media sosial.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Bilal",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80",
     "categoryId": "cat-viral",
     "categoryName": "Viral",
@@ -383,7 +383,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/chikuro.jpg",
-    "coverImageCaption": "Antrean pengunjung di gerai Chikuro Surabaya yang viral. (Foto: Dok. Redaksi Merem Kuliner / Bilal)",
+    "coverImageCaption": "Antrean pengunjung di gerai Chikuro Surabaya yang viral. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "chikuro",
@@ -412,7 +412,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "**SURABAYA** — Tren belanja kuliner melalui platform media sosial seperti TikTok kini semakin marak di kalangan masyarakat. Kehadiran fitur e-commerce yang menyatu dengan konten video ulasan makanan membuat pengguna kian tergiur untuk memesan berbagai sajian secara daring. Namun, pesatnya pertumbuhan transaksi kuliner di media sosial ini memicu perdebatan terkait efisiensi harga serta transparansi pemungutan pajak restoran yang biasanya dibebankan pada transaksi tatap muka.\n\nBagi sebagian besar konsumen, kepraktisan dan harga yang kompetitif menjadi alasan utama mereka berpindah ke platform digital. Salah seorang pembeli aktif, **Sebut saja IR**, mengaku lebih memilih memesan makanan melalui TikTok karena berbagai kemudahan yang ditawarkan.\n\n> *\"Saya beli di tiktok itu lebih murah dan mudah, bisa refund kapan aja lagi,\"* ujar IR saat membagikan pengalamannya bertransaksi kuliner secara daring.\n\nDi sisi lain, fenomena ini menjadi perhatian terkait potensi belum terintegrasinya transaksi kuliner digital dengan sistem perpajakan daerah secara menyeluruh. Meskipun harga yang dibayarkan konsumen terkadang sama dengan porsi di gerai fisik, belum semua penjual di platform sosial media menyetorkan kewajiban pajak yang setara dengan restoran konvensional. Penataan regulasi dinilai perlu dilakukan agar ekosistem perdagangan kuliner digital tetap adil bagi seluruh pelaku usaha.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Bilal",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80",
     "categoryId": "cat-merem-melek",
     "categoryName": "Merem Melek",
@@ -421,7 +421,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/kuliner-tiktok.jpg",
-    "coverImageCaption": "Transaksi pembelian kuliner di stan makanan dan pesanan daring via platform digital. (Foto: Dok. Redaksi Merem Kuliner / Bilal)",
+    "coverImageCaption": "Transaksi pembelian kuliner di stan makanan dan pesanan daring via platform digital. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "merem melek",
@@ -450,7 +450,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "Sering bepergian tetapi bingung mencari makanan yang enak dan mengenyangkan? Sego Njamoer dapat menjadi salah satu pilihan. Sego Njamoer merupakan outlet nasi jamur yang berfokus pada pengolahan jamur dan memiliki berbagai variasi menu olahan jamur.\n\nMenurut ANTARA, Sego Njamoer dikembangkan oleh mahasiswa Institut Teknologi Sepuluh Nopember (ITS) pada 2010. Produk tersebut mengolah jamur sebagai lauk pendamping nasi. Sejalan dengan taglinenya, jamur yang digunakan juga berasal dari petani jamur Indonesia. Sego Njamoer kini telah tersebar di beberapa lokasi di Surabaya.\n\nHarga nasi jamur di Sego Njamoer mulai dari Rp10.000. Dengan harga tersebut, pelanggan sudah bisa mendapatkan onigiri jamur dengan porsi reguler. Bagi pelanggan yang menginginkan porsi lebih mengenyangkan, tersedia ukuran jumbo dengan harga Rp14.000 atau sekitar 1,5 kali ukuran reguler. Cita rasa jamur yang kuat dan aroma khas menjadi salah satu daya tarik dari Sego Njamoer.\n\nSego Njamoer tidak hanya menyediakan nasi jamur, tetapi juga berbagai makanan ringan olahan jamur, seperti geprek jamur, cireng jamur, pentol jamur, dan masih banyak lagi.\n\n“Saya beli Sego Njamoer ini karena murah, sama juga saya ini cukup suka jamur, jadinya cukup sering beli,” ucap mahasiswa berinisial W yang sedang membeli Sego Njamoer.\n\nSego Njamoer menjadi perantara bagi petani jamur untuk mendapatkan penghasilan melalui pengolahan jamur. Karena ada doa petani jamur di setiap gigitannya.\n\n---\n**Sumber/Referensi:**\n- ANTARA, “Sego Njamoer, Jamur Rasa Daging dari ITS”, 27 April 2010. [Baca Berita di Antaranews](https://www.antaranews.com/berita/184373/sego-njamoer-jamur-rasa-daging-dari-its)",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Bilal",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80",
     "categoryId": "cat-rekomendasi",
     "categoryName": "Rekomendasi",
@@ -459,7 +459,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/sego-njamoer.jpg",
-    "coverImageCaption": "Outlet Sego Njamoer di Royal Plaza Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Bilal)",
+    "coverImageCaption": "Outlet Sego Njamoer di Royal Plaza Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "sego njamoer",
@@ -489,7 +489,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "Bagi mahasiswa yang sedang lapar dan mencari makanan dengan harga yang ramah di kantong, Mak Anis di Sentra Digital Kuliner (SDK) Ketintang, Surabaya, dapat menjadi salah satu pilihan. Tenant ini menyediakan beragam pilihan lauk dengan harga mulai dari Rp7.000.\n\nMak Anis merupakan salah satu tenant yang berada di area SDK Ketintang, tepatnya di dekat akses masuk parkiran motor. Tenant ini menawarkan berbagai pilihan lauk, mulai dari lalapan, ayam geprek, ayam kentucky, ikan, sayur, hingga telur ceplok. Selain variasi lauk, sambal menjadi salah satu pelengkap yang turut menjadi daya tarik bagi pelanggan Mak Anis.\n\nSalah satu menu yang ditawarkan adalah nasi dengan lalapan tahu-tempe seharga Rp7.000. Dalam satu porsi, pembeli mendapatkan nasi, sambal, serundeng, timun, tahu, tempe, dan terong goreng. Pilihan lauk juga dapat disesuaikan dengan selera pembeli.\n\nHarga yang terjangkau menjadi salah satu alasan mahasiswa memilih Mak Anis sebagai tempat makan. “Ya, Mak Anis memang murah banget, penolong lah di tanggal tua,” tutur seorang mahasiswa yang enggan disebutkan namanya.\n\nDengan pilihan lauk yang beragam dan harga mulai dari Rp7.000, Mak Anis dapat menjadi salah satu alternatif bagi mahasiswa yang mencari makanan terjangkau di kawasan SDK Ketintang.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Bilal",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80",
     "categoryId": "cat-rekomendasi",
     "categoryName": "Rekomendasi",
@@ -498,7 +498,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/mak-anis.jpg",
-    "coverImageCaption": "Tenant Warung Mak Anis di Sentra Digital Kuliner (SDK) Ketintang Surabaya ramai antrean pembeli. (Foto: Dok. Redaksi Merem Kuliner / Bilal)",
+    "coverImageCaption": "Tenant Warung Mak Anis di Sentra Digital Kuliner (SDK) Ketintang Surabaya ramai antrean pembeli. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "mak anis",
@@ -528,7 +528,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "content": "**SURABAYA** — Kawasan kuliner sekitar Tunjungan di daerah Genteng tak pernah sepi dari deretan jajanan favorit warga Kota Pahlawan. Pada Jumat (2/10/2026), lapak pedagang kaki lima (PKL) yang menjual telur gulung dan sempol ayam di Jalan Gentengan kembali dipadati antrean pembeli.\n\nLapak tersebut terus diburu pembeli dari berbagai kalangan karena menyajikan cita rasa yang lezat dengan harga yang sangat terjangkau. Kehadirannya menjadi salah satu titik jajanan favorit bagi masyarakat lokal maupun wisatawan yang sedang menikmati suasana hangat pusat kota Surabaya.\n\n### Kunci Sukses: Telur Murni dan Kualitas Bahan Terjaga\n\nDi tengah gempuran persaingan sesama pedagang jajanan di wilayah Genteng, sang pedagang memiliki strategi tersendiri untuk terus bertahan dan memikat pelanggan setia. Ia konsisten menggunakan adonan telur murni untuk racikan telur gulungnya, serta olahan sempol ayam yang gurih dan padat berasa.\n\nKualitas bahan yang selalu terjaga inilah yang menjadi kunci utamanya dalam memikat hati para pelanggan dan memenangi persaingan usaha kuliner jalanan (*street food*) di Surabaya.",
     "status": "published",
     "authorId": "auth-admin",
-    "authorName": "Bilal",
+    "authorName": "Filius Patris L",
     "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80",
     "categoryId": "cat-viral",
     "categoryName": "Viral",
@@ -537,7 +537,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "editorPick": true,
     "breaking": true,
     "coverImage": "/sempol.jpg",
-    "coverImageCaption": "Pedagang telur gulung dan sempol ayam melayani pembeli di lapak Jalan Gentengan dekat kawasan Tunjungan, Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Bilal)",
+    "coverImageCaption": "Pedagang telur gulung dan sempol ayam melayani pembeli di lapak Jalan Gentengan dekat kawasan Tunjungan, Surabaya. (Foto: Dok. Redaksi Merem Kuliner / Filius Patris L)",
     "additionalImages": [],
     "tags": [
       "telur gulung",
